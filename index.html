@@ -1,0 +1,348 @@
+<title>Shadman Sakief Hridoy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Shadman Sakief Hridoy, PhD candidate in Mechanical Engineering at the University of Tennessee, Knoxville. Research in convective heat transfer, CFD and liquid cooling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a researcher's personal site, calm and precise
+   IDEA a CFD results sheet: coolant flowing cold to hot through a pin-fin array
+   PICTURE large hero drawing of a staggered slotted pin array with streamlines shaded blue to red by temperature
+   COLOUR white ground, ink #111827, coolant blue #1d5fd1, heat red #d9442b, temperature gradient between them
+   TYPE Archivo 800 display + Inter text
+   LAYOUT laptop: name and links left, flow drawing right then sections in bands; phone: name, drawing, links stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1218);--ink:light-dark(#111827,#e8ebf1);--mute:light-dark(#4b5565,#a3acba);--line:light-dark(#e3e6eb,#262c37);--soft:light-dark(#f4f6f9,#161b24);--cold:light-dark(#1d5fd1,#5b93f5);--hot:light-dark(#d9442b,#f2694f);--pin:light-dark(#cfd5de,#39414f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cold);text-decoration-thickness:1px;text-underline-offset:3px}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,3.2vw,34px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--soft)}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(9,22,30,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(120,200,220,.25);padding:12px max(5vw,16px,env(safe-area-inset-right,0px)) 12px max(5vw,16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#09161e;z-index:6}
+nav.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav.top b{color:#fff;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:17px;margin-right:auto}
+nav.top a{color:#c9d6de;text-decoration:none;font-size:15px;font-weight:500}
+nav.top a:hover{color:#5fe0ee}
+.hero{position:relative;color:#e8f0f4;background:#09161e;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url(img/hero_bg.jpg) center/cover no-repeat;opacity:.9}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,22,30,.93) 0%,rgba(9,22,30,.8) 45%,rgba(9,22,30,.35) 100%),repeating-linear-gradient(0deg,rgba(120,210,230,.09) 0 1px,transparent 1px 56px),repeating-linear-gradient(90deg,rgba(120,210,230,.09) 0 1px,transparent 1px 56px)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(24px,4vw,56px)}
+.eyebrow{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.14em;color:#5fe0ee;margin:0 0 18px}
+.hero h1{font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:clamp(44px,6.2vw,84px);line-height:1.02;letter-spacing:-.025em;color:#fff}
+.cmap{height:4px;width:160px;border-radius:2px;margin:26px 0 22px;background:linear-gradient(90deg,#30123b,#4662d7,#1ae4b6,#a2fc3c,#faba39,#e4460a,#7a0403)}
+.hero .lead{color:#c3d1d9;font-size:18px;max-width:32em}
+.hero .links{margin-top:28px}
+.hero .btn{background:transparent;color:#e8f0f4;border-color:rgba(200,225,235,.45);border-radius:999px;padding:11px 20px}
+.hero .btn:hover{border-color:#5fe0ee;color:#5fe0ee}
+.hero .btn.main{background:#2fd3e0;border-color:#2fd3e0;color:#06242b}
+.hero .btn.main:hover{color:#06242b;filter:brightness(1.08)}
+.pcard{background:rgba(10,28,38,.85);border:1px solid rgba(120,210,230,.35);border-radius:16px;overflow:hidden}
+.pcard .ph{position:relative}
+.pcard .ph img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center top}
+.pcard .ph div{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 16px;background:linear-gradient(transparent,rgba(6,18,25,.92))}
+.pcard .ph b{display:block;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:clamp(24px,2.4vw,30px);color:#fff}
+.pcard .ph span{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.12em;color:#5fe0ee}
+.pcard .info{padding:18px 22px 22px;border-top:1px solid rgba(120,210,230,.3)}
+.pcard .info p{margin:0;font-size:15px;color:#e8f0f4;font-weight:600}
+.pcard .info small{display:block;color:#93a7b3;font-size:14px;margin-bottom:14px}
+.pcard .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.pcard .grid a{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border:1px solid rgba(200,225,235,.35);border-radius:8px;color:#e8f0f4;text-decoration:none;font-size:14px;font-weight:600}
+.pcard .grid a:hover{border-color:#5fe0ee;color:#5fe0ee}
+.pcard .grid a::after{content:"\2197";font-weight:400;opacity:.7}
+.note{position:relative;z-index:1;max-width:1180px;margin:0 auto;font-size:12px;color:#7f97a4;padding-bottom:14px}
+.role{font-size:18px;color:var(--mute);margin:12px 0 18px}
+.lead{font-size:17px;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:var(--bg)}
+.btn:hover{border-color:var(--cold);color:var(--cold)}
+.btn.main{background:var(--cold);border-color:var(--cold);color:#fff}
+.btn.main:hover{color:#fff;filter:brightness(1.08)}
+.fig{position:relative;min-height:400px;border-radius:14px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);background:color-mix(in srgb,var(--bg) 85%,transparent);padding:4px 10px;border-radius:6px}
+.legend i{display:block;width:90px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--cold),#8a5bb5,var(--hot))}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px;margin-top:22px}
+.facts div{border-top:2px solid var(--ink);padding-top:8px}
+.facts strong{display:block;font-family:Archivo,system-ui,sans-serif;font-size:28px;line-height:1.1}
+.facts span{font-size:14px;color:var(--mute)}
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tags span{font-size:14px;padding:5px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.edu{list-style:none;padding:0;margin:0}
+.edu li{padding:12px 0;border-bottom:1px solid var(--line)}
+.edu li b{display:block}
+.edu small{color:var(--mute);font-size:14px}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3.5vw,44px);align-items:start;padding-block:28px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.status{font-size:14px;color:var(--mute);margin-bottom:10px}
+.status em{font-style:normal;color:var(--hot);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:18px;margin:14px 0 4px}
+.key div strong{display:block;font-family:Archivo,system-ui,sans-serif;font-size:30px;color:var(--cold);line-height:1}
+.key div span{font-size:14px;color:var(--mute)}
+.shots{display:grid;gap:10px}
+.shots.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px}
+figure img{display:block;width:100%;height:auto;border-radius:4px}
+figcaption{font-size:13px;color:#4b5565;padding:6px 2px 0}
+.minor{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px;margin-top:10px}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--bg)}
+.card .status{margin-bottom:6px}
+.pubs{list-style:none;padding:0;margin:0;counter-reset:p}
+.pubs li{padding:14px 0 14px 46px;border-bottom:1px solid var(--line);position:relative;counter-increment:p}
+.pubs li::before{content:counter(p);position:absolute;left:0;top:14px;font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:22px;color:var(--cold)}
+.pubs .t{font-weight:600;display:block}
+.pubs .v{color:var(--mute);font-size:15px}
+.pubs .tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:999px;margin-left:6px;white-space:nowrap}
+.pubs .ok{background:color-mix(in srgb,var(--cold) 14%,transparent);color:var(--cold)}
+.pubs .rv{background:color-mix(in srgb,var(--hot) 14%,transparent);color:var(--hot)}
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n{white-space:nowrap}
+.tl{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cold)}
+.tl li.ind::before{background:var(--hot)}
+.tl small{display:block;color:var(--mute);font-size:14px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+footer p{margin:0;color:var(--mute);font-size:14px}
+@media(min-width:901px){.proj>div:first-child{position:sticky;top:76px}}
+@media(max-width:900px){.about,.proj,.two-col{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.pcard{max-width:460px}.hero::after{background:linear-gradient(rgba(9,22,30,.86),rgba(9,22,30,.72)),repeating-linear-gradient(0deg,rgba(120,210,230,.09) 0 1px,transparent 1px 56px),repeating-linear-gradient(90deg,rgba(120,210,230,.09) 0 1px,transparent 1px 56px)}}
+@media(max-width:600px){nav.top .wrap{gap:12px}nav.top b{width:100%}nav.top a{font-size:14px}.shots.two{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none!important}}
+@keyframes run{to{stroke-dashoffset:-60}}
+</style>
+
+<nav class="top"><div class="wrap">
+  <b>Shadman Sakief Hridoy</b>
+  <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#experience">Experience</a><a href="files/Shadman_Sakief_Hridoy_CV.pdf">CV</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">THERMAL-FLUIDS RESEARCHER</p>
+    <h1>Heat transfer for high&#8209;heat&#8209;flux cooling.</h1>
+    <div class="cmap" aria-hidden="true"></div>
+    <p class="lead">I build CFD and finite-element models of convective heat transfer, validate them against experiments, and use them to design better liquid cooling for high-heat-flux electronics and data centers.</p>
+    <div class="links">
+      <a class="btn main" href="#research">Explore my work &darr;</a>
+      <a class="btn" href="files/Shadman_Sakief_Hridoy_CV.pdf">Download CV</a>
+    </div>
+  </div>
+  <aside class="pcard">
+    <div class="ph"><img src="img/portrait_lg.jpg" alt="Portrait of Shadman Sakief Hridoy" width="720" height="800"><div><b>Shadman Sakief Hridoy</b><span>PH.D. CANDIDATE · GRADUATE RESEARCH ASSISTANT</span></div></div>
+    <div class="info">
+      <p>Department of Mechanical, Aerospace and Biomedical Engineering</p>
+      <small>The University of Tennessee, Knoxville</small>
+      <div class="grid">
+        <a href="mailto:shadmansakief.buet@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/shadman-sakief-buet/">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=_Rljzu4AAAAJ&hl=en">Google Scholar</a>
+        <a href="files/Shadman_Sakief_Hridoy_CV.pdf">CV</a>
+      </div>
+    </div>
+  </aside>
+</div>
+<p class="note">Background: velocity field from my CFD simulation of coolant flowing through slotted pin fins.</p>
+</header>
+
+<section class="band alt" id="about"><div class="wrap about">
+  <div>
+    <h2>About</h2>
+    <p>I am a PhD candidate in Mechanical Engineering at the University of Tennessee, Knoxville, advised by Prof. Prashant Singh, and I expect to graduate in May 2027. My dissertation focuses on heat transfer enhancement for liquid cooling of high-heat-flux electronics and data centers, built on three studies: a review of data center cooling technologies, ribbed minichannels, and slotted pin-fin arrays.</p>
+    <p>Before graduate school I spent almost two years as a Junior Team Leader at a British American Tobacco re-drying plant in Bangladesh, keeping pumps, valves and heat exchangers running and leading production lines of more than 200 operators.</p>
+    <div class="tags">
+      <span>Convective heat transfer</span><span>Conjugate heat transfer</span><span>CFD</span><span>Finite element methods</span><span>Liquid cooling</span><span>Data center thermal management</span><span>Design optimization</span><span>Physics-informed ML</span>
+    </div>
+    <div class="facts">
+      <div><strong>4</strong><span>journal papers, 2 published</span></div>
+      <div><strong>8</strong><span>semesters as a teaching assistant</span></div>
+      <div><strong>2</strong><span>years in industry</span></div>
+    </div>
+  </div>
+  <div>
+    <h3>Education</h3>
+    <ul class="edu">
+      <li><b>Ph.D., Mechanical Engineering</b>University of Tennessee, Knoxville<br><small>Aug 2022 to May 2027 (expected) · Proposal defended Nov 2026</small></li>
+      <li><b>M.S., Mechanical Engineering</b>University of Tennessee, Knoxville<br><small>July 2024</small></li>
+      <li><b>B.Sc., Mechanical Engineering</b>Bangladesh University of Engineering and Technology (BUET)<br><small>October 2018</small></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="research"><div class="wrap">
+  <h2>Research</h2>
+
+  <article class="proj">
+    <div>
+      <h3>Slotted pin-fin arrays for liquid cooling</h3>
+      <p class="status"><em>Published</em> · International Journal of Thermal Sciences, 2026</p>
+      <p>Pin-fin cold plates remove heat well, but the pins block the coolant and raise pressure drop and pumping power. I asked whether a single slot cut through each pin could keep the heat transfer while lowering that penalty.</p>
+      <p>Using 3D conjugate heat transfer models in Ansys Fluent, I compared four pin cross-sections (circle, teardrop, diamond, triangle), four pitch ratios, and solid versus slotted pins at Reynolds numbers from 100 to 550, validated against two experimental datasets.</p>
+      <p>For a solid pin, the wake bridges the gap to the next pin and causes high form drag. Through-flow in the slot fills that wake, while the side jets in the gaps keep the heat transfer coefficient within about 9% of the solid pin. Slotting helps most where blockage is worst, and hurts the triangle.</p>
+      <div class="key">
+        <div><strong>3.4×</strong><span>lower pressure drop, circular pins</span></div>
+        <div><strong>24%</strong><span>more heat transfer at equal pumping power</span></div>
+      </div>
+    </div>
+    <div class="shots">
+      <figure><img src="img/pf_domain.jpg" alt="Computational domain of the staggered pin-fin heat sink and periodic unit cell" loading="lazy"><figcaption>Computational domain: staggered pin-fin heat sink (a) and top view of the array (b).</figcaption></figure>
+      <div class="shots two">
+        <figure><img src="img/pf_velocity.jpg" alt="Normalized velocity contours for solid and slotted pins" loading="lazy"><figcaption>Normalized velocity, solid (a, c) vs. slotted (b, d).</figcaption></figure>
+        <figure><img src="img/pf_htc.jpg" alt="Endwall heat transfer coefficient for solid and slotted pins" loading="lazy"><figcaption>Endwall heat transfer coefficient, same cases.</figcaption></figure>
+      </div>
+      <div class="shots two">
+      <figure><img src="img/pf_wake.jpg" alt="Velocity contours for four solid and four slotted pin shapes at p/D 0.85" loading="lazy"><figcaption>Wake topology for all four shapes at p/D = 0.85: solid (top) vs. slotted (bottom).</figcaption></figure>
+      <figure><img src="img/pf_benchmark.jpg" alt="Thermal resistance versus pumping power compared with published heat sinks" loading="lazy"><figcaption>Slotted circle and teardrop sit in the lowest thermal resistance band against published designs.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Endwall-ribbed micro- and minichannels</h3>
+      <p class="status"><em>Under review</em> · Heat Transfer Engineering</p>
+      <p>Microchannels transfer heat well but clog and cost a lot of pumping power. I studied low-profile ribs on the heated endwall as a machinable way to enhance laminar heat transfer, comparing 90°, 45° and V ribs, continuous and truncated, in 0.5 mm and 2.5 mm channels at Reynolds numbers from 100 to 500.</p>
+      <p>The model was validated against three datasets (mean errors of about 4% in Nusselt number against Lee et al.). V-ribs led in both channel sizes: 45° and V ribs create counter-rotating vortex pairs that sweep the endwall, while 90° ribs help only near the ribs. In the 2.5 mm minichannel, V-ribs kept the benefit at a pressure drop of only 116 Pa, compared with 4,379 Pa at 0.5 mm.</p>
+      <div class="key">
+        <div><strong>2.53</strong><span>performance evaluation criterion, optimized V-ribs</span></div>
+        <div><strong>116 Pa</strong><span>V-rib pressure drop, 2.5 mm channel</span></div>
+      </div>
+    </div>
+    <div class="shots">
+      <div class="shots two">
+      <figure><img src="img/rib_geometry.jpg" alt="Continuous 90, 45 and V rib geometries" loading="lazy"><figcaption>Continuous rib configurations: 90°, 45° and V.</figcaption></figure>
+      <figure><img src="img/rib_vortex.jpg" alt="Secondary flow streamlines showing counter-rotating vortex pairs" loading="lazy"><figcaption>Secondary flow at five locations: 45° and V ribs form counter-rotating vortex pairs.</figcaption></figure>
+      </div>
+      <div class="shots two">
+        <figure><img src="img/rib_localnu.jpg" alt="Local Nusselt number on the endwall for six rib configurations" loading="lazy"><figcaption>Local Nusselt number on the endwall for all six rib designs.</figcaption></figure>
+        <figure><img src="img/rib_nu.jpg" alt="Average Nusselt number and heat transfer coefficient versus pressure drop" loading="lazy"><figcaption>Average Nusselt number vs. Re, and heat transfer coefficient vs. pressure drop.</figcaption></figure>
+      </div>
+      <figure><img src="img/rib_pec.jpg" alt="Heat transfer coefficient, pressure drop and PEC as functions of rib height and pitch" loading="lazy"><figcaption>Taller, tighter V-ribs (e/D<sub>h</sub> = 0.15, p/e = 7.5) reach a PEC of about 2.53 at Re = 500.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>CFD-based shape optimization of pin fins</h3>
+      <p class="status"><em>In progress</em> · Python</p>
+      <p>The goal is to refine the best slotted pin-fin design for lower thermal resistance at no extra pumping power. The optimizer I started from could not reproduce Fluent results. I traced the cause to a stabilization scheme that had replaced the continuity equation and lost 35 to 47% of the mass flow.</p>
+      <p>I rebuilt the finite-element flow solver, verified it against the DFG 2D-1 benchmark to within 0.01%, and cut mass error to 0.3%. The design search uses Sobol sampling, a Kriging surrogate and NSGA-II, and reports any gain smaller than the mesh can resolve as "not a result".</p>
+    </div>
+    <div class="shots">
+      <figure><img src="img/opt_pareto.jpg" alt="Verified Pareto front of thermal resistance versus pumping power" loading="lazy"><figcaption>Verified Pareto front of thermal resistance vs. pumping power, baseline marked.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Physics-informed neural networks for transient heat conduction</h3>
+      <p class="status">Independent study, 2023 to 2024 · Python</p>
+      <p>Hot spots in stacked chip packages are hard to measure, and sensors give temperatures at only a few points. I built physics-informed neural networks (PINNs) that learn a temperature field from sparse sensor data while obeying the heat equation, as a first step toward fast thermal estimation for chip packages.</p>
+      <p>The test case was 1D transient conduction through a 3.2 mm layer (k = 23.8 W/mK) with a 10<sup>5</sup> W/m<sup>2</sup> heat flux on one side and convection to 298 K on the other. The network (8 hidden layers of 60 neurons) was trained on the data loss plus losses for the governing equation and the convective boundary condition.</p>
+      <p>Adding only data, or physics without the right boundary information, left visible errors near the cooled surface. Including the convective boundary condition with the correct heat transfer coefficient (4,748 W/m<sup>2</sup>K) made the prediction almost overlap the exact solution in both time and space.</p>
+    </div>
+    <div class="shots">
+      <div class="shots two">
+        <figure><img src="img/pinn_problem.jpg" alt="Schematic of 1D transient conduction with heat flux and convective boundary" loading="lazy"><figcaption>Problem: heat flux in at one side, convection to ambient at the other.</figcaption></figure>
+        <figure><img src="img/pinn_arch.jpg" alt="Physics-informed neural network architecture" loading="lazy"><figcaption>PINN architecture: data loss and physics loss combined in training.</figcaption></figure>
+      </div>
+      <figure><img src="img/pinn_guess_h.jpg" alt="PINN prediction with a guessed convection coefficient compared with exact temperature" loading="lazy"><figcaption>With a guessed convection coefficient (3,000 W/m<sup>2</sup>K): predictions (dashed) drift from the exact solution (solid).</figcaption></figure>
+      <figure><img src="img/pinn_exact_h.jpg" alt="PINN prediction with the exact convection coefficient overlapping the exact temperature" loading="lazy"><figcaption>With the exact boundary condition: predictions overlap the exact temperature over time (left) and through the layer (right).</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Rotating cylinders for mixed convection</h3>
+      <p class="status"><em>Published</em> · ASME Journal of Heat Transfer, 2022</p>
+      <p>A finite-element study of conjugate mixed convection in a differentially heated square cavity with two rotating, heat-conducting cylinders, examining rotation direction, cylinder spacing, Reynolds number, speed ratio and material.</p>
+      <p>Rotating both cylinders counterclockwise gave the best heat transfer, 2.63% higher than rotating both clockwise, and rotating cylinders transferred about 4% more heat than stationary ones at the best location.</p>
+    </div>
+    <div class="shots two">
+      <figure><img src="img/rot_setup.jpg" alt="Cavity with two rotating cylinders" loading="lazy"><figcaption>Problem setup.</figcaption></figure>
+      <figure><img src="img/rot_isotherms.jpg" alt="Isotherms for different rotation directions and Reynolds numbers" loading="lazy"><figcaption>Isotherms across rotation cases.</figcaption></figure>
+    </div>
+  </article>
+
+  <h3 style="margin-top:28px">More work</h3>
+  <div class="minor">
+    <div class="card"><h3>Data center cooling review</h3><p class="status"><em>Under review</em> · Renewable and Sustainable Energy Reviews</p><p>A comprehensive review of cooling technologies for data centers, and the opening chapter of my dissertation.</p></div>
+    <div class="card"><h3>Slot shape design</h3><p class="status"><em>In progress</em></p><p>Follow-up study comparing slot shapes in slotted cylindrical pins; the wavy slot performed best, and its parameters are now being refined.</p></div>
+    <div class="card"><h3>Lattice cooling channels</h3><p class="status"><em>In progress</em> · Independent study</p><p>Simulating turbulent flow and endwall heat transfer in channels built from modified body-centered cubic lattice cells.</p></div>
+    
+  </div>
+</div></section>
+
+<section class="band alt" id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <ol class="pubs">
+    <li><a class="t" href="https://www.sciencedirect.com/science/article/pii/S1290072926008434">Influence of pin slotting on thermal hydraulic performance of staggered pin arrays with different cross-sectional shapes and spacings</a><span class="v"><b>S.S. Hridoy</b>, P. Singh · International Journal of Thermal Sciences, 2026</span><span class="tag ok">Published</span></li>
+    <li><a class="t" href="https://asmedigitalcollection.asme.org/heattransfer/article/144/2/022601/1129406">Effect of parameters of rotating cylinders on the heat transfer advancement</a><span class="v">E. Azim, M.J.H. Sagor, <b>S.S. Hridoy</b>, A.B.M.R. Hasan, S.M.A. Rahman, A. Alim, T. Abdelhamid · ASME Journal of Heat Transfer, 144(2), 022601, 2022</span><span class="tag ok">Published</span></li>
+    <li><span class="t">A comprehensive review on datacenter cooling technologies</span><span class="v"><b>S.S. Hridoy</b>, P. Singh · Renewable and Sustainable Energy Reviews</span><span class="tag rv">Under review</span></li>
+    <li><span class="t">Thermal hydraulic performance of minichannels featuring ribs at the endwalls</span><span class="v"><b>S.S. Hridoy</b>, P. Singh · Heat Transfer Engineering</span><span class="tag rv">Under review</span></li>
+  </ol>
+</div></section>
+
+<section class="band" id="teaching"><div class="wrap two-col">
+  <div>
+    <h2>Teaching</h2>
+    <p>Graduate Teaching Assistant at UTK for eight semesters across five undergraduate courses. I hold office hours to help students with concepts and homework, grade and proctor exams with the instructor, and prepare and deliver lectures when the instructor is away.</p>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Course</th><th>Semesters</th></tr></thead>
+      <tbody>
+        <tr><td>ME 331 Thermodynamics</td><td class="n">Fall 2025, Fall 2026</td></tr>
+        <tr><td>ME 466 Elements of Machine Design II</td><td class="n">Spring 2025</td></tr>
+        <tr><td>ME 231 Engineering Dynamics</td><td>Fall 2023, Fall 2024, Spring 2026</td></tr>
+        <tr><td>ME 475/477 Thermal Engineering</td><td class="n">Spring 2023</td></tr>
+        <tr><td>ME/AE 210 Professional Topics</td><td class="n">Fall 2022</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section class="band alt" id="experience"><div class="wrap two-col">
+  <div>
+    <h2>Experience</h2>
+    <ul class="tl">
+      <li><b>Graduate Research Assistant</b><small>University of Tennessee, Knoxville · Aug 2022 to present</small>CFD and heat transfer research on liquid cooling, ribbed channels and pin fins.</li>
+      <li><b>Graduate Teaching Assistant</b><small>University of Tennessee, Knoxville · Aug 2022 to present</small>Thermodynamics, thermal engineering, dynamics and machine design.</li>
+      <li class="ind"><b>Junior Team Leader, Re-drying Plant</b><small>British American Tobacco Bangladesh · Nov 2020 to Jul 2022</small>Led two production lines of 200+ operators; kept pumps, valves and heat exchangers running and worked with the equipment supplier on re-dryer automation.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Simulation</h3><p>Ansys Fluent, COMSOL Multiphysics, OpenFOAM; conjugate heat transfer; finite-element and finite-volume methods; validation against experiments.</p></div>
+      <div class="card"><h3>Programming</h3><p>Python (NumPy, SciPy, Matplotlib), MATLAB, C/C++; surrogate optimization; physics-informed neural networks.</p></div>
+      <div class="card"><h3>Design</h3><p>SolidWorks, AutoCAD.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><h3>Get in touch</h3><p>shadmansakief.buet@gmail.com · Louisville, TN</p></div>
+  <div class="links" style="margin-top:0">
+    <a class="btn" href="mailto:shadmansakief.buet@gmail.com">Email</a>
+    <a class="btn" href="https://scholar.google.com/citations?user=_Rljzu4AAAAJ&hl=en">Google Scholar</a>
+    <a class="btn" href="https://www.linkedin.com/in/shadman-sakief-buet/">LinkedIn</a>
+    <a class="btn main" href="files/Shadman_Sakief_Hridoy_CV.pdf">CV</a>
+  </div>
+</div></footer>
+
+
